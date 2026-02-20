@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "brand": "BEAR COMP",
+    "city": "Ростов-на-Дону",
+    "updatedAt": "2026-02-20T10:00:00.000Z"
+  },
+  "trustMetrics": {
+    "since": "2019",
+    "builtPc": "3000+",
+    "reviews": "800+",
+    "warranty": "12 месяцев + до 5 лет через магазин",
+    "hardware": "Только новое железо",
+    "updatedAt": "2026-02-20T10:00:00.000Z"
+  },
+  "contacts": {
+    "phone": "+7 (863) 000-00-00",
+    "telegram": "@bearcomp",
+    "vk": "vk.com/bearcomp",
+    "address": "Ростов-на-Дону, ул. Примерная, 10",
+    "hours": "Пн-Сб 10:00-20:00",
+    "updatedAt": "2026-02-20T10:00:00.000Z"
+  },
+  "builds": [
+    {
+      "id": "aurora-r5",
+      "name": "AURORA R5",
+      "image": "https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=1200&q=80",
+      "price": 124900,
+      "priceStatus": "actual",
+      "updatedAt": "2026-02-20T10:00:00.000Z",
+      "availability": "В наличии",
+      "leadTime": "Отгрузка за 1 день",
+      "budget": "middle",
+      "tasks": ["gaming", "streaming"],
+      "resolution": "2K",
+      "gpuBrand": "NVIDIA",
+      "cpu": "Ryzen 5 7500F",
+      "gpu": "RTX 4070",
+      "ram": "32 ГБ DDR5",
+      "ssd": "1 ТБ NVMe",
+      "fpsInfo": "Cyberpunk 2077: 90+ FPS (2K, High)",
+      "upgrades": ["RTX 4070 SUPER", "2 ТБ SSD", "Жидкостное охлаждение"]
+    },
+    {
+      "id": "titan-i7",
+      "name": "TITAN I7",
+      "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=1200&q=80",
+      "price": 189900,
+      "priceStatus": "actual",
+      "updatedAt": "2026-02-20T10:00:00.000Z",
+      "availability": "Под заказ",
+      "leadTime": "Сборка 3-5 дней",
+      "budget": "high",
+      "tasks": ["gaming", "3d"],
+      "resolution": "4K",
+      "gpuBrand": "NVIDIA",
+      "cpu": "Intel Core i7-14700KF",
+      "gpu": "RTX 4080 SUPER",
+      "ram": "32 ГБ DDR5",
+      "ssd": "2 ТБ NVMe",
+      "fpsInfo": "Alan Wake 2: 85+ FPS (4K, DLSS Quality)",
+      "upgrades": ["64 ГБ RAM", "4 ТБ SSD", "Кастомный кабель-менеджмент"]
+    },
+    {
+      "id": "workstation-pro",
+      "name": "WORKSTATION PRO",
+      "image": "https://images.unsplash.com/photo-1587202372583-49330a15584d?auto=format&fit=crop&w=1200&q=80",
+      "price": null,
+      "priceStatus": "estimate",
+      "updatedAt": "2026-02-20T10:00:00.000Z",
+      "availability": "Уточняется",
+      "leadTime": "Срок уточняется",
+      "budget": "high",
+      "tasks": ["render", "edit"],
+      "resolution": "4K",
+      "gpuBrand": "AMD",
+      "cpu": "Ryzen 9 9950X",
+      "gpu": "Radeon RX 7900 XTX",
+      "ram": "64 ГБ DDR5",
+      "ssd": "2 ТБ NVMe",
+      "fpsInfo": "Blender Classroom: ускорение рендера до 2.3x",
+      "upgrades": ["128 ГБ RAM", "10GbE", "Профессиональная калибровка"]
+    }
+  ],
+  "reviews": [
+    {"id":"r1","name":"Иван","text":"Собрали ПК за 2 дня, всё прозрачно и по чеку.","rating":5,"verified":true,"updatedAt":"2026-02-20T10:00:00.000Z"},
+    {"id":"r2","name":"Марина","text":"Помогли подобрать тихую сборку под дизайн-студию.","rating":5,"verified":true,"updatedAt":"2026-02-20T10:00:00.000Z"},
+    {"id":"r3","name":"Алексей","text":"Отличный сервис, объяснили каждый компонент и тесты.","rating":4,"verified":true,"updatedAt":"2026-02-20T10:00:00.000Z"}
+  ],
+  "offers": [
+    {"title":"Скидка 5% на апгрейд RAM + SSD","active":true,"updatedAt":"2026-02-20T10:00:00.000Z"}
+  ],
+  "calculatorProfiles": [
+    {
+      "id": "budget-gaming",
+      "mode": "budget",
+      "min": 90000,
+      "max": 140000,
+      "task": "gaming",
+      "result": {"cpu":"Ryzen 5 7500F","gpu":"RTX 4070","ram":"32 ГБ","ssd":"1 ТБ","base":124900}
+    },
+    {
+      "id": "budget-creator",
+      "mode": "budget",
+      "min": 140000,
+      "max": 230000,
+      "task": "render",
+      "result": {"cpu":"Core i7-14700KF","gpu":"RTX 4080 SUPER","ram":"32 ГБ","ssd":"2 ТБ","base":189900}
+    }
+  ],
+  "quizRules": [
+    {
+      "id": "q-gaming-2k",
+      "conditions": {"task":"gaming","resolution":"2K"},
+      "buildIds": ["aurora-r5"],
+      "reason": "Сбалансированная связка для 2K с запасом на апгрейд"
+    },
+    {
+      "id": "q-gaming-4k",
+      "conditions": {"task":"gaming","resolution":"4K"},
+      "buildIds": ["titan-i7"],
+      "reason": "Флагманская производительность в 4K и стриминге"
+    }
+  ]
+}
